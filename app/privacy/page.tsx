@@ -27,7 +27,7 @@ export default function PrivacyPage() {
           <li>你的答题进度（当前题号、是否开始 / 完成）</li>
           <li>彩蛋触发记录、Demo 付费解锁状态</li>
           <li>我们<strong>不</strong>收集你的姓名、邮箱、手机号、地理位置或任何可识别身份的信息</li>
-          <li>我们<strong>不</strong>使用第三方分析服务（如 Google Analytics、Hotjar）</li>
+          <li>我们使用 PostHog 统计匿名页面浏览与「开始 / 完成 / 分享」等行为事件，<strong>不</strong>上传答案、人格类型或任何可识别信息</li>
         </ul>
 
         <h2 className="section-title mb-3 mt-8">数据去哪了</h2>
@@ -39,7 +39,9 @@ export default function PrivacyPage() {
 
         <h2 className="section-title mb-3 mt-8">Cookies 和追踪</h2>
         <p>
-          本站<strong>不使用</strong>任何 cookie 来追踪你。也不使用任何第三方广告或分析脚本。
+          本站不使用广告或第三方追踪脚本。我们使用 PostHog 统计匿名页面浏览与上述行为事件，
+          它会在浏览器本地保存一个匿名标识用于区分回访；统计内容不含答案、人格类型或身份信息，
+          浏览器开启「请勿跟踪（DNT）」时不会上报。
           我们的服务完全托管在 GitHub Pages，访问日志由 GitHub 提供通用访问日志，
           但这些日志不包含可识别你身份的信息。
         </p>

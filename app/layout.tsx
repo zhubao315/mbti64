@@ -4,6 +4,7 @@ import Link from "next/link";
 import BrandLogo from "@/components/BrandLogo";
 import MobileNav from "@/components/MobileNav";
 import JsonLd from "@/components/JsonLd";
+import AnalyticsRouteTracker from "@/components/AnalyticsRouteTracker";
 import { METADATA_BASE, SITE_DESC, SITE_NAME, absoluteUrl, withBasePath } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -45,6 +46,7 @@ export const metadata: Metadata = {
     description: SITE_DESC,
   },
   robots: { index: true, follow: true },
+  referrer: "strict-origin-when-cross-origin",
   formatDetection: { telephone: false },
 };
 
@@ -80,6 +82,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="zh-CN">
       <body className="min-h-dvh antialiased">
         <JsonLd />
+        <script
+          src={withBasePath("/js/zhubao-analytics.js")}
+          async
+          {...({ fetchpriority: "low" } as Record<string, string>)}
+          data-site-id="mbti64"
+          data-site-group="CREATE"
+          data-repo="zhubao315/mbti64"
+        />
+        <AnalyticsRouteTracker />
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-[10px] focus:bg-white focus:px-5 focus:py-2.5 focus:text-sm focus:font-semibold focus:text-navy focus:shadow-lift"

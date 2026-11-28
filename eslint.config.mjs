@@ -16,6 +16,27 @@ const eslintConfig = [
     },
   },
   {
+    // Unified PostHog loader: browser globals + PostHog's compressed snippet.
+    files: ["public/js/**/*.js"],
+    languageOptions: {
+      globals: {
+        window: "readonly",
+        document: "readonly",
+        navigator: "readonly",
+        MutationObserver: "readonly",
+        setTimeout: "readonly",
+        URL: "readonly",
+        URLSearchParams: "readonly",
+        self: "readonly",
+      },
+    },
+    rules: {
+      "@typescript-eslint/no-unused-expressions": "off",
+      "no-unused-expressions": "off",
+      "@typescript-eslint/no-unused-vars": ["error", { caughtErrors: "none" }],
+    },
+  },
+  {
     ignores: [
       "node_modules/**",
       ".next/**",
