@@ -27,10 +27,12 @@ const config: Config = {
         line: "#E8E8E8",
         ink: {
           DEFAULT: "#172B45",
-          soft: "#5A6A7E",
+          // a11y 2026-12-15：#5A6A7E 在 analyst-soft(#E5DEFF) 等淡色底上仅 4.24:1（axe 实测 4.27），
+          // 加深至 #526175 后对最浅族群底 4.87:1，对白底 6.4:1
+          soft: "#526175",
           mute: "#5B6B80",
         },
-        text: { primary: "#172B45", secondary: "#5A6A7E", muted: "#5B6B80" },
+        text: { primary: "#172B45", secondary: "#526175", muted: "#5B6B80" },
         border: { DEFAULT: "#E8E8E8", strong: "#CBD5E1" },
 
         /* ---- 四大人格族群色（唯一分类语义色） ----

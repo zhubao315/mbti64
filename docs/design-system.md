@@ -18,7 +18,7 @@
 | 卡片背景 | `#FFFFFF` paper |
 | 描边 | `#E8E8E8` line / `#CBD5E1` border-strong |
 | 主文字 | `#172B45` ink |
-| 次文字 | `#5A6A7E` ink-soft |
+| 次文字 | `#526175` ink-soft |
 | 弱文字 | `#5B6B80` ink-mute |
 
 ### 四大人格族群色（唯一分类语义色）
