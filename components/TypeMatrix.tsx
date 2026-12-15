@@ -104,7 +104,7 @@ export default function TypeMatrix({
                   />
                 )}
                 {tab.label}
-                <span className="text-[10.5px] font-medium opacity-70">{count}</span>
+                <span className="text-[10.5px] font-medium">{count}</span>
               </button>
             );
           })}

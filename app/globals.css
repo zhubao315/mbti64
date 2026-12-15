@@ -21,7 +21,7 @@
 
   --text-primary: #172b45;
   --text-secondary: #526175; /* a11y 2026-12-15：淡色底上加深，见 tailwind.config.ts */
-  --text-muted: #5b6b80;
+  --text-muted: #526175; /* a11y 2026-12-15：软底加深，同 --text-secondary */
 
   --analyst: #7b61ff;
   --analyst-text: #5a3fd1;
